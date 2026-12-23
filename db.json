@@ -1,0 +1,85 @@
+{
+  "customers": [
+    {
+      "id": 1,
+      "name": "Meera Iyer",
+      "pan": "DEMOX1000Z",
+      "mobile": "9000000100",
+      "email": "meera.iyer@example.com",
+      "dob": "1990-01-15",
+      "address": "1 Sample Street, Chennai",
+      "status": "Active"
+    },
+    {
+      "id": 2,
+      "name": "Arjun Nair",
+      "pan": "DEMOX1001Z",
+      "mobile": "9000000101",
+      "email": "arjun.nair@example.com",
+      "dob": "1991-02-15",
+      "address": "2 Sample Street, Chennai",
+      "status": "Active"
+    },
+    {
+      "id": 3,
+      "name": "Kavya Rao",
+      "pan": "DEMOX1002Z",
+      "mobile": "9000000102",
+      "email": "kavya.rao@example.com",
+      "dob": "1992-03-15",
+      "address": "3 Sample Street, Chennai",
+      "status": "Inactive"
+    },
+    {
+      "id": 4,
+      "name": "Rohan Shah",
+      "pan": "DEMOX1003Z",
+      "mobile": "9000000103",
+      "email": "rohan.shah@example.com",
+      "dob": "1993-04-15",
+      "address": "4 Sample Street, Chennai",
+      "status": "Active"
+    },
+    {
+      "id": 5,
+      "name": "Diya Sen",
+      "pan": "DEMOX1004Z",
+      "mobile": "9000000104",
+      "email": "diya.sen@example.com",
+      "dob": "1994-05-15",
+      "address": "5 Sample Street, Chennai",
+      "status": "Active"
+    },
+    {
+      "id": 6,
+      "name": "Vikram Das",
+      "pan": "DEMOX1005Z",
+      "mobile": "9000000105",
+      "email": "vikram.das@example.com",
+      "dob": "1995-06-15",
+      "address": "6 Sample Street, Chennai",
+      "status": "Inactive"
+    },
+    {
+      "id": 7,
+      "name": "Sara Ali",
+      "pan": "DEMOX1006Z",
+      "mobile": "9000000106",
+      "email": "sara.ali@example.com",
+      "dob": "1996-07-15",
+      "address": "7 Sample Street, Chennai",
+      "status": "Active"
+    },
+    {
+      "id": 8,
+      "name": "Neha Patel",
+      "pan": "DEMOX1007Z",
+      "mobile": "9000000107",
+      "email": "neha.patel@example.com",
+      "dob": "1997-08-15",
+      "address": "8 Sample Street, Chennai",
+      "status": "Active"
+    }
+  ],
+  "accounts": []
+}
